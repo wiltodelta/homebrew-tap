@@ -3,8 +3,8 @@ class RemoveAiWatermarks < Formula
 
   desc "Clean AI watermarks and provenance in images, video, and text"
   homepage "https://github.com/wiltodelta/remove-ai-watermarks"
-  url "https://files.pythonhosted.org/packages/5f/92/23578794924c964d7aa6ed93e2a714729eebc54ccb68e9ab170fbc2176b3/remove_ai_watermarks-0.82.0.tar.gz"
-  sha256 "5dd7ae951befa3ae7803b50b509fced182ab9061bf3d4daee99c4d0455059095"
+  url "https://files.pythonhosted.org/packages/59/c8/a31a5d589a2ab12824a5a7aeec8010fa75d53bb93f5051d00651313d7744/remove_ai_watermarks-0.82.1.tar.gz"
+  sha256 "88a53b68bb9a2b669486d60c3f51b8d7f90518a71c24565503f0e2a6ab4235ac"
   license "Apache-2.0"
 
   option "without-default-extras", "Skip the default visible image support"
