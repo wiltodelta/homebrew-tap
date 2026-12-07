@@ -1,6 +1,6 @@
 cask "translate-like-me" do
-  version "3.7.26"
-  sha256 "fdd73a79c22297baa223e8021b5fbb721993753015b65d60f0455b41dea96d6f"
+  version "3.7.27"
+  sha256 "261c3a6b29c8b56e9087c2221715d977567c13d2309749828b9fe553bd1c1c3f"
 
   url "https://github.com/wiltodelta/translate-like-me/releases/download/v#{version}/Translate-Like-Me-v#{version}-macOS.zip"
   name "Translate Like Me"
