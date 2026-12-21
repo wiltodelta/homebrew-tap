@@ -1,6 +1,6 @@
 # wiltodelta/tap
 
-Homebrew formulae by [@wiltodelta](https://github.com/wiltodelta).
+Install macOS apps and command-line tools by [@wiltodelta](https://github.com/wiltodelta) with Homebrew.
 
 ## remove-ai-watermarks
 
@@ -85,6 +85,20 @@ Apple silicon, macOS 15 or later. [Source repo](https://github.com/wiltodelta/tr
 
 ```sh
 brew install --cask wiltodelta/tap/translate-like-me
+```
+
+The app updates itself with Sparkle, so `brew upgrade` leaves it alone.
+
+## watch-me-sleep
+
+Set a timer from the menu bar to put your Mac to sleep without using the
+camera. Night watch can start a timer automatically and optionally check
+for closed eyes on your Mac.
+Apple silicon, macOS 15 or later. [Source repo](https://github.com/wiltodelta/watch-me-sleep).
+
+```sh
+brew install --cask wiltodelta/tap/watch-me-sleep
+brew list --versions --cask watch-me-sleep
 ```
 
 The app updates itself with Sparkle, so `brew upgrade` leaves it alone.
