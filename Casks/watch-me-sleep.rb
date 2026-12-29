@@ -1,6 +1,6 @@
 cask "watch-me-sleep" do
-  version "3.7.12"
-  sha256 "7d9805034b23af417302e518b35747ae6ee4a5b100c60cec32385500b2c51778"
+  version "3.7.13"
+  sha256 "2dfa14a6960a21bd7c59d547e3939825dfaed5a9a6702161ea55aebc71d1c900"
 
   url "https://github.com/wiltodelta/watch-me-sleep/releases/download/v#{version}/Watch-Me-Sleep-v#{version}-macOS.zip"
   name "Watch Me Sleep"
