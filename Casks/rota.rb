@@ -1,6 +1,6 @@
 cask "rota" do
-  version "0.2.70"
-  sha256 "56f483e7549b51723b4de25feeff0a846ba71996c879c7c7d47cc98ab5dd04e4"
+  version "0.2.71"
+  sha256 "32621261dc389e6b84241fb43f57692c39e89a71316fea20380d8760177f6582"
 
   url "https://github.com/wiltodelta/rota/releases/download/v#{version}/Rota-v#{version}-macOS.zip"
   name "Rota"
