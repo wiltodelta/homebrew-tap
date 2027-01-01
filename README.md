@@ -1,6 +1,6 @@
 # wiltodelta/tap
 
-Install macOS apps and command-line tools by [@wiltodelta](https://github.com/wiltodelta) with Homebrew.
+Install macOS apps and command-line tools by [Victor Kuznetsov](https://wiltodelta.com/) ([@wiltodelta](https://github.com/wiltodelta)) with Homebrew.
 
 ## remove-ai-watermarks
 
@@ -68,7 +68,7 @@ revision; syncing the same artifact preserves the revision.
 ## rota
 
 A menu-bar app that schedules agent routines on Claude Code, Codex, Grok Build,
-Antigravity, or a shell, then shows the results and continues the conversation.
+Antigravity, Pi, or a shell, then shows the results and continues the conversation.
 Apple silicon, macOS 15 or later. [Source repo](https://github.com/wiltodelta/rota).
 
 ```sh
@@ -79,8 +79,9 @@ The app updates itself with Sparkle, so `brew upgrade` leaves it alone.
 
 ## translate-like-me
 
-A menu-bar app that translates the selected text in any app with a global
-hotkey, in your own writing style, through Claude, ChatGPT or Grok.
+A menu-bar app that translates selected text, rewrites rough notes in your own
+writing style, and dictates at your cursor on Mac using offline local models or
+Claude Code, Codex, Grok Build, and Antigravity.
 Apple silicon, macOS 15 or later. [Source repo](https://github.com/wiltodelta/translate-like-me).
 
 ```sh
@@ -117,4 +118,4 @@ brew install <formula>
 ## License
 
 Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) for the
-full text.
+full text. Made by [Victor Kuznetsov](https://wiltodelta.com/).
